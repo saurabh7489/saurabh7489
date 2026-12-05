@@ -126,12 +126,12 @@ Skill Radar
             class="axis"/>
         
     <polygon
-        points="280.0,126.4 428.1,224.5 395.2,376.5 280.0,427.3 189.5,362.3 247.1,291.0"
+        points="280.0,125.7 428.1,224.5 395.2,376.5 280.0,428.6 189.5,362.3 247.1,291.0"
         class="radar"/>
     
         <circle
             cx="280.0"
-            cy="126.4"
+            cy="125.7"
             r="5"
             class="point"/>
 
@@ -173,7 +173,7 @@ Skill Radar
         
         <circle
             cx="280.0"
-            cy="427.3"
+            cy="428.6"
             r="5"
             class="point"/>
 
@@ -293,12 +293,12 @@ Language Mix
             class="axis"/>
         
     <polygon
-        points="820.0,246.6 873.0,279.4 839.0,321.0 820.0,327.1 811.7,314.8 813.3,306.1"
+        points="820.0,247.1 873.2,279.3 839.0,320.9 820.0,327.6 811.8,314.8 813.3,306.1"
         class="radar"/>
     
         <circle
             cx="820.0"
-            cy="246.6"
+            cy="247.1"
             r="5"
             class="point"/>
 
@@ -311,8 +311,8 @@ Language Mix
         </text>
         
         <circle
-            cx="873.0"
-            cy="279.4"
+            cx="873.2"
+            cy="279.3"
             r="5"
             class="point"/>
 
@@ -326,7 +326,7 @@ Language Mix
         
         <circle
             cx="839.0"
-            cy="321.0"
+            cy="320.9"
             r="5"
             class="point"/>
 
@@ -340,7 +340,7 @@ Language Mix
         
         <circle
             cx="820.0"
-            cy="327.1"
+            cy="327.6"
             r="5"
             class="point"/>
 
@@ -353,7 +353,7 @@ Language Mix
         </text>
         
         <circle
-            cx="811.7"
+            cx="811.8"
             cy="314.8"
             r="5"
             class="point"/>
