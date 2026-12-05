@@ -126,12 +126,12 @@ Skill Radar
             class="axis"/>
         
     <polygon
-        points="280.0,125.7 428.1,224.5 395.2,376.5 280.0,428.6 189.5,362.3 247.1,291.0"
+        points="280.0,122.8 428.1,224.5 395.2,376.5 280.0,427.7 189.5,362.3 247.1,291.0"
         class="radar"/>
     
         <circle
             cx="280.0"
-            cy="125.7"
+            cy="122.8"
             r="5"
             class="point"/>
 
@@ -173,7 +173,7 @@ Skill Radar
         
         <circle
             cx="280.0"
-            cy="428.6"
+            cy="427.7"
             r="5"
             class="point"/>
 
@@ -293,12 +293,12 @@ Language Mix
             class="axis"/>
         
     <polygon
-        points="820.0,247.1 873.2,279.3 839.0,320.9 820.0,327.6 811.8,314.8 813.3,306.1"
+        points="820.0,247.6 874.0,278.8 838.8,320.9 820.0,327.5 811.8,314.7 813.4,306.2"
         class="radar"/>
     
         <circle
             cx="820.0"
-            cy="247.1"
+            cy="247.6"
             r="5"
             class="point"/>
 
@@ -311,8 +311,8 @@ Language Mix
         </text>
         
         <circle
-            cx="873.2"
-            cy="279.3"
+            cx="874.0"
+            cy="278.8"
             r="5"
             class="point"/>
 
@@ -325,7 +325,7 @@ Language Mix
         </text>
         
         <circle
-            cx="839.0"
+            cx="838.8"
             cy="320.9"
             r="5"
             class="point"/>
@@ -340,7 +340,7 @@ Language Mix
         
         <circle
             cx="820.0"
-            cy="327.6"
+            cy="327.5"
             r="5"
             class="point"/>
 
@@ -354,7 +354,7 @@ Language Mix
         
         <circle
             cx="811.8"
-            cy="314.8"
+            cy="314.7"
             r="5"
             class="point"/>
 
@@ -367,8 +367,8 @@ Language Mix
         </text>
         
         <circle
-            cx="813.3"
-            cy="306.1"
+            cx="813.4"
+            cy="306.2"
             r="5"
             class="point"/>
 
