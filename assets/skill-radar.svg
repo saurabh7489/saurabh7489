@@ -126,12 +126,12 @@ Skill Radar
             class="axis"/>
         
     <polygon
-        points="280.0,122.8 428.1,224.5 395.2,376.5 280.0,429.7 189.5,362.3 247.1,291.0"
+        points="280.0,120.0 428.1,224.5 395.2,376.5 280.0,428.6 189.5,362.3 247.1,291.0"
         class="radar"/>
     
         <circle
             cx="280.0"
-            cy="122.8"
+            cy="120.0"
             r="5"
             class="point"/>
 
@@ -173,7 +173,7 @@ Skill Radar
         
         <circle
             cx="280.0"
-            cy="429.7"
+            cy="428.6"
             r="5"
             class="point"/>
 
@@ -293,12 +293,12 @@ Language Mix
             class="axis"/>
         
     <polygon
-        points="820.0,247.6 873.7,279.0 838.7,320.8 820.0,328.3 811.9,314.7 813.4,306.2"
+        points="820.0,246.5 873.2,279.3 838.5,320.7 820.0,328.2 811.9,314.6 813.5,306.2"
         class="radar"/>
     
         <circle
             cx="820.0"
-            cy="247.6"
+            cy="246.5"
             r="5"
             class="point"/>
 
@@ -311,8 +311,8 @@ Language Mix
         </text>
         
         <circle
-            cx="873.7"
-            cy="279.0"
+            cx="873.2"
+            cy="279.3"
             r="5"
             class="point"/>
 
@@ -325,8 +325,8 @@ Language Mix
         </text>
         
         <circle
-            cx="838.7"
-            cy="320.8"
+            cx="838.5"
+            cy="320.7"
             r="5"
             class="point"/>
 
@@ -340,7 +340,7 @@ Language Mix
         
         <circle
             cx="820.0"
-            cy="328.3"
+            cy="328.2"
             r="5"
             class="point"/>
 
@@ -354,7 +354,7 @@ Language Mix
         
         <circle
             cx="811.9"
-            cy="314.7"
+            cy="314.6"
             r="5"
             class="point"/>
 
@@ -367,7 +367,7 @@ Language Mix
         </text>
         
         <circle
-            cx="813.4"
+            cx="813.5"
             cy="306.2"
             r="5"
             class="point"/>
