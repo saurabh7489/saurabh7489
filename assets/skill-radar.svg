@@ -126,7 +126,7 @@ Skill Radar
             class="axis"/>
         
     <polygon
-        points="280.0,120.0 428.1,224.5 395.2,376.5 280.0,420.1 189.5,362.3 247.1,291.0"
+        points="280.0,120.0 428.1,224.5 395.2,376.5 280.0,443.0 188.7,362.7 189.5,257.8"
         class="radar"/>
     
         <circle
@@ -173,7 +173,7 @@ Skill Radar
         
         <circle
             cx="280.0"
-            cy="420.1"
+            cy="443.0"
             r="5"
             class="point"/>
 
@@ -182,12 +182,12 @@ Skill Radar
             y="535.0"
             text-anchor="middle"
             class="label">
-            HTML/CSS
+            Node.js
         </text>
         
         <circle
-            cx="189.5"
-            cy="362.3"
+            cx="188.7"
+            cy="362.7"
             r="5"
             class="point"/>
 
@@ -196,12 +196,12 @@ Skill Radar
             y="422.5"
             text-anchor="end"
             class="label">
-            DSA
+            HTML/CSS
         </text>
         
         <circle
-            cx="247.1"
-            cy="291.0"
+            cx="189.5"
+            cy="257.8"
             r="5"
             class="point"/>
 
@@ -210,7 +210,7 @@ Skill Radar
             y="197.5"
             text-anchor="end"
             class="label">
-            Node.js
+            DSA
         </text>
         
 
@@ -293,12 +293,12 @@ Language Mix
             class="axis"/>
         
     <polygon
-        points="820.0,237.1 869.1,281.7 837.3,320.0 820.0,326.7 812.6,314.3 814.0,306.5"
+        points="820.0,231.8 866.8,283.0 836.5,319.5 820.0,326.1 812.9,314.1 814.3,306.7"
         class="radar"/>
     
         <circle
             cx="820.0"
-            cy="237.1"
+            cy="231.8"
             r="5"
             class="point"/>
 
@@ -311,8 +311,8 @@ Language Mix
         </text>
         
         <circle
-            cx="869.1"
-            cy="281.7"
+            cx="866.8"
+            cy="283.0"
             r="5"
             class="point"/>
 
@@ -325,8 +325,8 @@ Language Mix
         </text>
         
         <circle
-            cx="837.3"
-            cy="320.0"
+            cx="836.5"
+            cy="319.5"
             r="5"
             class="point"/>
 
@@ -340,7 +340,7 @@ Language Mix
         
         <circle
             cx="820.0"
-            cy="326.7"
+            cy="326.1"
             r="5"
             class="point"/>
 
@@ -353,8 +353,8 @@ Language Mix
         </text>
         
         <circle
-            cx="812.6"
-            cy="314.3"
+            cx="812.9"
+            cy="314.1"
             r="5"
             class="point"/>
 
@@ -367,8 +367,8 @@ Language Mix
         </text>
         
         <circle
-            cx="814.0"
-            cy="306.5"
+            cx="814.3"
+            cy="306.7"
             r="5"
             class="point"/>
 
